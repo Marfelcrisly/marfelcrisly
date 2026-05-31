@@ -73,7 +73,7 @@ Alih-alih sekadar membaca, ini adalah teknologi yang biasa saya gunakan sehari-h
 </a>
 <br>
 <b>Data Analysis with Spreadsheets and SQL</b><br>
-<i>Coursera</i>
+<i>Meta-Coursera</i>
 </td>
 </tr>
 <tr>
@@ -86,14 +86,17 @@ Alih-alih sekadar membaca, ini adalah teknologi yang biasa saya gunakan sehari-h
 <i>Dicoding Indonesia</i>
 </td>
 <td width="50%" valign="top" style="padding-top: 20px;">
-<div style="height: 100%; min-height: 200px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #888; border: 2px dashed #ccc; border-radius: 10px; padding: 20px; background-color: rgba(0,0,0,0.02);">
-<span style="font-size: 24px; margin-bottom: 10px;">🚀</span>
-<i>Ruang untuk pencapaian selanjutnya...</i>
-</div>
+<a href="docs/Belajar%20Fundamental%20Pemrosesan%20Data.pdf" target="_blank">
+<img src="img/Belajar%20Fundamental%20Pemrosesan%20Data.jpeg" alt="Belajar Fundamental Pemrosesan Data" width="100%" style="border-radius: 10px; box-shadow: 0 6px 12px rgba(0,0,0,0.15); margin-bottom: 12px; cursor: pointer;"/>
+</a>
+<br>
+<b>Belajar Fundamental Pemrosesan Data</b><br>
+<i>Dicoding Indonesia</i>
 </td>
 </tr>
 </table>
 <br>
+
 ---
 
 ### 📈 GitHub Stats
