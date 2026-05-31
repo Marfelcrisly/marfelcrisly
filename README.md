@@ -82,7 +82,7 @@ Alih-alih sekadar membaca, ini adalah teknologi yang biasa saya gunakan sehari-h
 <img src="img/Sertifikat%20Kompetensi%20-%20Dicoding%20Indonesia.jpeg" alt="Sertifikat Kompetensi Dicoding" width="100%" style="border-radius: 10px; box-shadow: 0 6px 12px rgba(0,0,0,0.15); margin-bottom: 12px; cursor: pointer;"/>
 </a>
 <br>
-<b>Sertifikat Kompetensi Profesional</b><br>
+<b>Belajar Machine Learning untuk Pemula</b><br>
 <i>Dicoding Indonesia</i>
 </td>
 <td width="50%" valign="top" style="padding-top: 20px;">
