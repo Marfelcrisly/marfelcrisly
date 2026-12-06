@@ -4,6 +4,33 @@
 
 Dengan fondasi yang kuat di sisi *front-end* (**ReactJS**) serta pemahaman arsitektur *back-end* yang solid (**PHP & Laravel**), saya terbiasa menjembatani logika sistem dengan pengalaman pengguna yang optimal. Selain pengembangan web, saya juga memiliki ketertarikan mendalam dan keahlian praktis di bidang **Data Analitik** dan **Artificial Intelligence (AI)**.
 
+<p align="center">
+  <a href="https://marfelcrisly.github.io/porto-marfel/">
+    <img src="https://marfelcrisly.github.io/porto-marfel/og-image.png" alt="Marfel Crisly — The Digital Frontier" width="100%"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://marfelcrisly.github.io/porto-marfel/"><img src="https://img.shields.io/badge/Lihat_Portofolio-3b7bff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Lihat Portofolio"/></a>
+</p>
+
+---
+
+### 🚀 Proyek Unggulan
+
+**[Sispak CBR — Diagnosa Kerusakan Laptop](https://github.com/Marfelcrisly/sispak-cbr-diagnosa-laptop)** · *Skripsi*
+
+Sistem pakar berbasis **Laravel** dengan metode **Case-Based Reasoning (CBR)**: gejala yang dipilih pengguna dibandingkan dengan basis kasus lama, lalu sistem merekomendasikan kerusakan yang paling mirip beserta solusinya. Menerapkan siklus 4R (*Retrieve, Reuse, Revise, Retain*) dengan tiga peran pengguna: Admin, Teknisi, dan User.
+
+👉 [Coba mesin diagnosisnya langsung di portofolio](https://marfelcrisly.github.io/porto-marfel/#featured)
+
+| Proyek | Ringkasan | Teknologi |
+| --- | --- | --- |
+| [Customer Segmentation & Predictive Analytics](https://github.com/Marfelcrisly/customer-segmentation-predictive-analytics) | Segmentasi pelanggan dengan *clustering*, lalu model klasifikasi untuk pelanggan baru. Random Forest hasil *tuning* mencapai akurasi 92% (F1 0,92) pada data uji. | Python, Pandas, scikit-learn |
+| [SIMS PPOB](https://github.com/Marfelcrisly/sims-ppob-marfelcrisly) | Aplikasi pembayaran digital: membership, top up saldo, pembayaran layanan, dan riwayat transaksi. | React, Redux Toolkit, Formik |
+| [Toko AI E-commerce](https://github.com/Marfelcrisly/toko-ai-ecommerce) | Prototipe toko online dengan asisten belanja berbasis Google Gemini yang menjawab sesuai katalog produk. | Python, Flask, Gemini API |
+| [Diagnosa Lambung](https://github.com/Marfelcrisly/diagnosaLambung) | Sistem pakar penyakit lambung yang mencocokkan gejala pasien dengan kasus berbobot. | PHP, CodeIgniter 4, MySQL |
+
 ---
 
 ### 🛠️ Keahlian Teknologi & Tools
